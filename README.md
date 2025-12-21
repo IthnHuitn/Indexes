@@ -96,7 +96,7 @@ film(film_id)
 
 ### Задание 3
 
-```
+```html
 
 Тип индекса	              PostgreSQL	MySQL	Назначение
 GIN	                       ✅	     ❌	Полнотекст, массивы, JSONB
